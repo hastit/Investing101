@@ -17,6 +17,11 @@ targets:
       - Views
       - Models
       - Managers
+      - LessonEngine
+      - CourseStructure
+    resources:
+      - path: CourseStructure
+        buildPhase: resources
     info:
       path: Info.plist
       properties:

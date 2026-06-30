@@ -1,0 +1,667 @@
+{
+  "chapter": {
+    "id": "chapter_1",
+    "title": "Pourquoi les investissements créent de la valeur",
+    "icon": "💡",
+    "color": "#90EE90",
+    "totalXP": 130,
+    "estimatedDuration": "35-45 minutes",
+    "chapterBadge": {
+      "id": "badge_ch1",
+      "name": "Première étincelle",
+      "icon": "✨"
+    },
+    "lessons": [
+      {
+        "id": "lesson_1_1",
+        "title": "Qu'est-ce qu'un investissement ?",
+        "xpReward": 30,
+        "estimatedDuration": "8-10 minutes",
+        "badgeUnlocked": null,
+        "prerequisites": [],
+        "blocks": [
+          {
+            "id": "block_1_1_1",
+            "type": "teaching",
+            "content": {
+              "title": "Dépenser vs Investir",
+              "text": "Quand tu achètes un café à 5€, tu le bois et c'est fini. L'argent est parti.\n\nMais quand tu achètes une part d'Apple, tu possèdes un petit morceau d'une entreprise qui travaille pour toi. Ton argent peut grandir."
+            }
+          },
+          {
+            "id": "block_1_1_2",
+            "type": "exercise",
+            "exerciseType": "multiple_choice",
+            "xp": 5,
+            "content": {
+              "question": "Tu achètes un nouveau téléphone à 800€. Est-ce un investissement ?",
+              "options": [
+                {"id": "a", "text": "Oui, c'est un investissement"},
+                {"id": "b", "text": "Non, c'est une dépense"},
+                {"id": "c", "text": "Ça dépend de la marque"}
+              ],
+              "correctAnswer": "b",
+              "explanation": "Un téléphone perd de la valeur dès que tu l'achètes. Dans un an, il vaudra moins. C'est une dépense, pas un investissement."
+            }
+          },
+          {
+            "id": "block_1_1_3",
+            "type": "teaching",
+            "content": {
+              "title": "La règle d'or",
+              "text": "Un investissement, c'est mettre de l'argent dans quelque chose qui peut te rapporter plus d'argent plus tard.\n\nUne dépense, c'est échanger de l'argent contre quelque chose qui perd de la valeur ou disparaît."
+            }
+          },
+          {
+            "id": "block_1_1_4",
+            "type": "exercise",
+            "exerciseType": "drag_and_drop",
+            "xp": 5,
+            "content": {
+              "question": "Classe ces achats : investissement ou dépense ?",
+              "items": [
+                {"id": "item1", "text": "Actions Apple"},
+                {"id": "item2", "text": "Billet de concert"},
+                {"id": "item3", "text": "Appartement locatif"},
+                {"id": "item4", "text": "Vacances à Bali"},
+                {"id": "item5", "text": "ETF S&P 500"},
+                {"id": "item6", "text": "Voiture neuve"}
+              ],
+              "categories": [
+                {"id": "invest", "name": "Investissement"},
+                {"id": "expense", "name": "Dépense"}
+              ],
+              "correctAnswers": {
+                "item1": "invest",
+                "item2": "expense",
+                "item3": "invest",
+                "item4": "expense",
+                "item5": "invest",
+                "item6": "expense"
+              },
+              "explanation": "Les actions, ETF et immobilier locatif peuvent prendre de la valeur ou générer des revenus. Les concerts, vacances et voitures perdent leur valeur immédiatement ou avec le temps."
+            }
+          },
+          {
+            "id": "block_1_1_5",
+            "type": "teaching",
+            "content": {
+              "title": "Les 3 critères d'un investissement",
+              "text": "Pour être un investissement, il faut :\n\n1️⃣ Potentiel de gain — Ça peut valoir plus demain\n2️⃣ Création de valeur — Ça produit quelque chose d'utile\n3️⃣ Revenu possible — Ça peut te payer (dividendes, loyers, intérêts)"
+            }
+          },
+          {
+            "id": "block_1_1_6",
+            "type": "exercise",
+            "exerciseType": "true_false",
+            "xp": 5,
+            "content": {
+              "question": "Une montre de luxe à 10 000€ est un investissement car elle pourrait prendre de la valeur.",
+              "correctAnswer": false,
+              "explanation": "Piège ! La plupart des montres perdent de la valeur. Seules quelques montres rares de collection prennent de la valeur, et c'est très difficile à prévoir. Pour un débutant, c'est une dépense, pas un investissement."
+            }
+          },
+          {
+            "id": "block_1_1_7",
+            "type": "exercise",
+            "exerciseType": "multiple_choice",
+            "xp": 5,
+            "content": {
+              "question": "Marie met 1 000€ dans un compte épargne à 3% par an. Dans un an, elle aura :",
+              "options": [
+                {"id": "a", "text": "1 000€ (pareil)"},
+                {"id": "b", "text": "1 030€"},
+                {"id": "c", "text": "970€"}
+              ],
+              "correctAnswer": "b",
+              "explanation": "3% de 1 000€ = 30€. Marie aura 1 030€. Son argent a travaillé pour elle. C'est un investissement simple !"
+            }
+          },
+          {
+            "id": "block_1_1_8",
+            "type": "exercise",
+            "exerciseType": "true_false",
+            "xp": 5,
+            "content": {
+              "question": "Acheter des actions d'une entreprise, c'est comme lui prêter de l'argent.",
+              "correctAnswer": false,
+              "explanation": "Non ! Acheter des actions, c'est devenir propriétaire d'une partie de l'entreprise. Prêter de l'argent, c'est autre chose (on verra ça dans la prochaine leçon)."
+            }
+          },
+          {
+            "id": "block_1_1_9",
+            "type": "exercise",
+            "exerciseType": "multiple_choice",
+            "xp": 5,
+            "content": {
+              "question": "Quel est l'objectif principal d'un investissement ?",
+              "options": [
+                {"id": "a", "text": "Dépenser son argent intelligemment"},
+                {"id": "b", "text": "Faire travailler son argent pour qu'il grandisse"},
+                {"id": "c", "text": "Acheter des choses de valeur"},
+                {"id": "d", "text": "Économiser pour plus tard"}
+              ],
+              "correctAnswer": "b",
+              "explanation": "Investir, c'est faire travailler ton argent. Pendant que tu dors, ton argent investi peut générer des gains. C'est la magie de l'investissement !"
+            }
+          }
+        ],
+        "finalQuiz": {
+          "id": "quiz_1_1",
+          "title": "Quiz final",
+          "questions": [
+            {
+              "id": "q1",
+              "type": "multiple_choice",
+              "question": "Laquelle de ces affirmations est VRAIE ?",
+              "options": [
+                {"id": "a", "text": "Toutes les dépenses sont des investissements"},
+                {"id": "b", "text": "Un investissement peut perdre de la valeur"},
+                {"id": "c", "text": "Les investissements sont toujours sûrs"},
+                {"id": "d", "text": "Dépenser et investir, c'est pareil"}
+              ],
+              "correctAnswer": "b",
+              "explanation": "Les investissements peuvent perdre de la valeur ! C'est le risque. Mais sur le long terme, ils ont le potentiel de gagner."
+            }
+          ]
+        },
+        "completion": {
+          "message": "Bravo ! Tu sais maintenant faire la différence entre dépenser et investir.",
+          "xpEarned": 30,
+          "nextLesson": "lesson_1_2"
+        }
+      },
+      {
+        "id": "lesson_1_2",
+        "title": "Posséder une entreprise vs prêter de l'argent",
+        "xpReward": 30,
+        "estimatedDuration": "8-10 minutes",
+        "badgeUnlocked": null,
+        "prerequisites": ["lesson_1_1"],
+        "blocks": [
+          {
+            "id": "block_1_2_1",
+            "type": "teaching",
+            "content": {
+              "title": "Deux façons d'investir",
+              "text": "Imagine que ton ami ouvre une boulangerie. Tu peux l'aider de deux façons :\n\n🥐 Option 1 : Tu deviens associé (tu possèdes une partie de la boulangerie)\n\n💶 Option 2 : Tu lui prêtes de l'argent (il te rembourse avec des intérêts)"
+            }
+          },
+          {
+            "id": "block_1_2_2",
+            "type": "exercise",
+            "exerciseType": "multiple_choice",
+            "xp": 6,
+            "content": {
+              "question": "Si tu deviens associé de la boulangerie à 20%, que se passe-t-il si elle fait 10 000€ de profit ?",
+              "options": [
+                {"id": "a", "text": "Tu ne reçois rien"},
+                {"id": "b", "text": "Tu reçois 2 000€ (20% des profits)"},
+                {"id": "c", "text": "Tu reçois 10 000€"}
+              ],
+              "correctAnswer": "b",
+              "explanation": "En tant qu'associé à 20%, tu as droit à 20% des profits. 20% de 10 000€ = 2 000€. C'est comme ça que fonctionnent les actions !"
+            }
+          },
+          {
+            "id": "block_1_2_3",
+            "type": "teaching",
+            "content": {
+              "title": "Actionnaire = Propriétaire",
+              "text": "Quand tu achètes une action Apple, tu deviens actionnaire.\n\nTu possèdes un minuscule morceau d'Apple. Si Apple gagne de l'argent, tu en profites. Si Apple perd de l'argent... toi aussi."
+            }
+          },
+          {
+            "id": "block_1_2_4",
+            "type": "exercise",
+            "exerciseType": "true_false",
+            "xp": 6,
+            "content": {
+              "question": "Si tu possèdes 1 action Apple, tu es propriétaire d'une partie d'Apple.",
+              "correctAnswer": true,
+              "explanation": "Exact ! Même avec une seule action, tu es officiellement actionnaire d'Apple. Tu possèdes environ 0,000000006% de l'entreprise. Petit, mais réel !"
+            }
+          },
+          {
+            "id": "block_1_2_5",
+            "type": "teaching",
+            "content": {
+              "title": "Créancier = Prêteur",
+              "text": "Quand tu prêtes de l'argent à une entreprise, tu deviens créancier.\n\nL'entreprise te doit de l'argent. Elle doit te rembourser + te payer des intérêts. Peu importe si elle fait des profits ou des pertes."
+            }
+          },
+          {
+            "id": "block_1_2_6",
+            "type": "exercise",
+            "exerciseType": "scenario_decision",
+            "xp": 6,
+            "content": {
+              "scenario": "Tu prêtes 1 000€ à une entreprise avec 5% d'intérêt par an. L'entreprise fait un profit record de 1 million d'euros cette année.",
+              "question": "Combien vas-tu recevoir ?",
+              "options": [
+                {"id": "a", "text": "Une part du million"},
+                {"id": "b", "text": "1 050€ (ton prêt + 5% d'intérêts)"},
+                {"id": "c", "text": "1 000€ seulement"}
+              ],
+              "correctAnswer": "b",
+              "explanation": "En tant que créancier, tu reçois seulement ce qui était convenu : ton capital + les intérêts. Les gros profits ? C'est pour les actionnaires, pas pour toi."
+            }
+          },
+          {
+            "id": "block_1_2_7",
+            "type": "exercise",
+            "exerciseType": "match_pairs",
+            "xp": 6,
+            "content": {
+              "question": "Associe chaque terme à sa définition :",
+              "pairs": [
+                {"left": "Actionnaire", "right": "Propriétaire d'une partie de l'entreprise"},
+                {"left": "Créancier", "right": "Prêteur d'argent à l'entreprise"},
+                {"left": "Action", "right": "Part de propriété"},
+                {"left": "Obligation", "right": "Titre de dette (prêt)"}
+              ],
+              "explanation": "Les actions = propriété. Les obligations = prêt. Deux façons très différentes d'investir !"
+            }
+          },
+          {
+            "id": "block_1_2_8",
+            "type": "teaching",
+            "content": {
+              "title": "Le trade-off",
+              "text": "🎯 Actionnaire : Gros potentiel de gain, mais risque de tout perdre\n\n🛡️ Créancier : Gain limité aux intérêts, mais plus sécurisé\n\nSi l'entreprise fait faillite, les créanciers sont payés en premier. Les actionnaires... souvent rien."
+            }
+          },
+          {
+            "id": "block_1_2_9",
+            "type": "exercise",
+            "exerciseType": "scenario_decision",
+            "xp": 6,
+            "content": {
+              "scenario": "Une startup te propose deux options :\nA) Acheter 5% de la startup pour 10 000€\nB) Prêter 10 000€ à 8% d'intérêt par an",
+              "question": "Si la startup devient le prochain Apple, quelle option t'aurait rendu le plus riche ?",
+              "options": [
+                {"id": "a", "text": "Option A (être actionnaire)"},
+                {"id": "b", "text": "Option B (être créancier)"},
+                {"id": "c", "text": "C'est pareil"}
+              ],
+              "correctAnswer": "a",
+              "explanation": "Si la startup vaut 1 milliard, tes 5% valent 50 millions ! En créancier, tu aurais juste récupéré 10 800€. Le potentiel de gain est énorme... mais le risque aussi."
+            }
+          }
+        ],
+        "finalQuiz": {
+          "id": "quiz_1_2",
+          "title": "Quiz final",
+          "questions": [
+            {
+              "id": "q1",
+              "type": "multiple_choice",
+              "question": "Qui prend le plus de risque ?",
+              "options": [
+                {"id": "a", "text": "L'actionnaire"},
+                {"id": "b", "text": "Le créancier"},
+                {"id": "c", "text": "Les deux prennent le même risque"}
+              ],
+              "correctAnswer": "a",
+              "explanation": "L'actionnaire prend plus de risque car il peut tout perdre. Mais il peut aussi gagner beaucoup plus si l'entreprise réussit."
+            }
+          ]
+        },
+        "completion": {
+          "message": "Tu connais maintenant la différence entre actionnaire et créancier !",
+          "xpEarned": 30,
+          "nextLesson": "lesson_1_3"
+        }
+      },
+      {
+        "id": "lesson_1_3",
+        "title": "Comment une entreprise crée de la richesse",
+        "xpReward": 35,
+        "estimatedDuration": "10-12 minutes",
+        "badgeUnlocked": null,
+        "prerequisites": ["lesson_1_2"],
+        "blocks": [
+          {
+            "id": "block_1_3_1",
+            "type": "teaching",
+            "content": {
+              "title": "La machine à créer de la valeur",
+              "text": "Une entreprise, c'est une machine :\n\n💰 Elle prend de l'argent (capital)\n🔧 Elle crée un produit ou service\n👥 Elle le vend à des clients\n📈 Elle fait du profit\n\nSi elle fait bien son travail, elle vaut de plus en plus."
+            }
+          },
+          {
+            "id": "block_1_3_2",
+            "type": "exercise",
+            "exerciseType": "order_steps",
+            "xp": 6,
+            "content": {
+              "question": "Remets dans l'ordre le cycle de création de richesse :",
+              "items": [
+                {"id": "step1", "text": "L'entreprise fait un profit"},
+                {"id": "step2", "text": "L'entreprise crée un produit"},
+                {"id": "step3", "text": "Les clients achètent le produit"},
+                {"id": "step4", "text": "L'entreprise utilise le capital"},
+                {"id": "step5", "text": "L'entreprise grandit et prend de la valeur"}
+              ],
+              "correctOrder": ["step4", "step2", "step3", "step1", "step5"],
+              "explanation": "Capital → Produit → Ventes → Profit → Croissance. C'est le cycle vertueux qui crée de la richesse !"
+            }
+          },
+          {
+            "id": "block_1_3_3",
+            "type": "teaching",
+            "content": {
+              "title": "Exemple : La boulangerie",
+              "text": "Marie ouvre une boulangerie avec 50 000€.\n\nAnnée 1 : Elle vend pour 100 000€ de pain. Coûts : 80 000€. Profit : 20 000€.\n\nElle réinvestit le profit pour acheter un deuxième four."
+            }
+          },
+          {
+            "id": "block_1_3_4",
+            "type": "exercise",
+            "exerciseType": "mini_calculation",
+            "xp": 6,
+            "content": {
+              "question": "La boulangerie de Marie fait 150 000€ de ventes la deuxième année. Ses coûts sont de 110 000€. Quel est son profit ?",
+              "inputType": "number",
+              "correctAnswer": 40000,
+              "tolerance": 0,
+              "unit": "€",
+              "hint": "Profit = Ventes - Coûts",
+              "explanation": "150 000€ - 110 000€ = 40 000€ de profit. Le deuxième four a payé ! La boulangerie crée de plus en plus de richesse."
+            }
+          },
+          {
+            "id": "block_1_3_5",
+            "type": "teaching",
+            "content": {
+              "title": "Pourquoi les entreprises rentables valent plus",
+              "text": "Si une entreprise fait 1 million de profit par an, elle vaut beaucoup.\n\nPourquoi ? Parce que ces profits futurs ont de la valeur aujourd'hui.\n\nC'est comme une poule aux œufs d'or. Plus elle pond d'œufs, plus elle vaut cher."
+            }
+          },
+          {
+            "id": "block_1_3_6",
+            "type": "exercise",
+            "exerciseType": "multiple_choice",
+            "xp": 6,
+            "content": {
+              "question": "Entreprise A fait 100 000€ de profit/an. Entreprise B fait 500 000€ de profit/an. Laquelle vaut probablement plus ?",
+              "options": [
+                {"id": "a", "text": "Entreprise A"},
+                {"id": "b", "text": "Entreprise B"},
+                {"id": "c", "text": "On ne peut pas savoir"}
+              ],
+              "correctAnswer": "b",
+              "explanation": "En général, plus une entreprise est profitable, plus elle vaut. B génère 5x plus de profit, elle vaut probablement beaucoup plus."
+            }
+          },
+          {
+            "id": "block_1_3_7",
+            "type": "teaching",
+            "content": {
+              "title": "Apple : de 0 à 3 000 milliards",
+              "text": "En 1976, Apple valait quelques milliers de dollars.\n\nAujourd'hui, Apple vaut plus de 3 000 milliards de dollars.\n\nPourquoi ? Parce qu'Apple a créé des produits (iPhone, Mac) que des milliards de gens achètent. Les profits ont explosé."
+            }
+          },
+          {
+            "id": "block_1_3_8",
+            "type": "exercise",
+            "exerciseType": "fill_blank",
+            "xp": 6,
+            "content": {
+              "question": "Complète : Plus une entreprise fait de _____, plus elle prend de la _____.",
+              "blanks": [
+                {
+                  "id": "blank1",
+                  "correctAnswers": ["profit", "profits", "bénéfices", "bénéfice"],
+                  "position": 0
+                },
+                {
+                  "id": "blank2",
+                  "correctAnswers": ["valeur"],
+                  "position": 1
+                }
+              ],
+              "explanation": "Profit et valeur sont liés. Une entreprise qui génère beaucoup de profits voit sa valeur augmenter."
+            }
+          },
+          {
+            "id": "block_1_3_9",
+            "type": "exercise",
+            "exerciseType": "true_false",
+            "xp": 5,
+            "content": {
+              "question": "Une entreprise qui ne fait jamais de profit ne peut jamais prendre de valeur.",
+              "correctAnswer": false,
+              "explanation": "Faux ! Des entreprises comme Amazon ont perdu de l'argent pendant des années. Mais les investisseurs croyaient aux profits futurs. Aujourd'hui, Amazon est l'une des entreprises les plus valorisées au monde."
+            }
+          },
+          {
+            "id": "block_1_3_10",
+            "type": "exercise",
+            "exerciseType": "mini_calculation",
+            "xp": 6,
+            "content": {
+              "question": "Une startup fait 0€ de profit cette année, mais les investisseurs pensent qu'elle fera 10 millions par an dans 5 ans. La startup peut-elle avoir de la valeur aujourd'hui ?",
+              "inputType": "choice",
+              "options": [
+                {"id": "a", "text": "Oui, car les profits futurs comptent"},
+                {"id": "b", "text": "Non, pas de profit = pas de valeur"}
+              ],
+              "correctAnswer": "a",
+              "explanation": "Oui ! La valeur d'une entreprise inclut ses profits futurs espérés. C'est pourquoi des startups sans profit valent parfois des milliards."
+            }
+          }
+        ],
+        "finalQuiz": {
+          "id": "quiz_1_3",
+          "title": "Quiz final",
+          "questions": [
+            {
+              "id": "q1",
+              "type": "order_steps",
+              "question": "Dans quel ordre une entreprise crée-t-elle de la richesse ?",
+              "items": [
+                {"id": "a", "text": "Vendre aux clients"},
+                {"id": "b", "text": "Créer un produit"},
+                {"id": "c", "text": "Faire du profit"},
+                {"id": "d", "text": "Investir le capital"}
+              ],
+              "correctOrder": ["d", "b", "a", "c"],
+              "explanation": "Capital → Produit → Ventes → Profit. C'est le cycle de création de richesse."
+            }
+          ]
+        },
+        "completion": {
+          "message": "Tu comprends maintenant comment les entreprises créent de la richesse !",
+          "xpEarned": 35,
+          "nextLesson": "lesson_1_4"
+        }
+      },
+      {
+        "id": "lesson_1_4",
+        "title": "Pourquoi les investisseurs gagnent de l'argent",
+        "xpReward": 35,
+        "estimatedDuration": "8-10 minutes",
+        "badgeUnlocked": {
+          "id": "badge_lesson_1_4",
+          "name": "Créateur de valeur",
+          "icon": "💎"
+        },
+        "prerequisites": ["lesson_1_3"],
+        "blocks": [
+          {
+            "id": "block_1_4_1",
+            "type": "teaching",
+            "content": {
+              "title": "Tu es co-propriétaire",
+              "text": "Quand tu achètes une action, tu ne fais pas un pari au casino.\n\nTu deviens propriétaire d'une vraie entreprise avec de vrais employés, de vrais produits, et de vrais profits.\n\nSi l'entreprise grandit, ta part grandit aussi."
+            }
+          },
+          {
+            "id": "block_1_4_2",
+            "type": "exercise",
+            "exerciseType": "multiple_choice",
+            "xp": 7,
+            "content": {
+              "question": "Tu possèdes 1% d'une entreprise qui vaut 1 million. L'entreprise double et vaut maintenant 2 millions. Combien vaut ta part ?",
+              "options": [
+                {"id": "a", "text": "10 000€ (pareil qu'avant)"},
+                {"id": "b", "text": "20 000€"},
+                {"id": "c", "text": "1 million"}
+              ],
+              "correctAnswer": "b",
+              "explanation": "Ta part était de 1% de 1M = 10 000€. Maintenant c'est 1% de 2M = 20 000€. Ta richesse a doublé car l'entreprise a doublé !"
+            }
+          },
+          {
+            "id": "block_1_4_3",
+            "type": "teaching",
+            "content": {
+              "title": "Les deux façons de gagner",
+              "text": "En tant qu'actionnaire, tu gagnes de l'argent de deux façons :\n\n📈 Plus-value : L'action vaut plus qu'à l'achat (tu vends plus cher)\n\n💵 Dividendes : L'entreprise te verse une partie de ses profits"
+            }
+          },
+          {
+            "id": "block_1_4_4",
+            "type": "exercise",
+            "exerciseType": "scenario_decision",
+            "xp": 7,
+            "content": {
+              "scenario": "Tu as acheté une action à 100€. Aujourd'hui elle vaut 150€. L'entreprise t'a aussi versé 5€ de dividendes.",
+              "question": "Quel est ton gain total ?",
+              "options": [
+                {"id": "a", "text": "50€"},
+                {"id": "b", "text": "55€"},
+                {"id": "c", "text": "5€"}
+              ],
+              "correctAnswer": "b",
+              "explanation": "Plus-value : 150€ - 100€ = 50€. Dividendes : 5€. Total : 55€. Tu as gagné avec la hausse du prix ET les dividendes !"
+            }
+          },
+          {
+            "id": "block_1_4_5",
+            "type": "teaching",
+            "content": {
+              "title": "Tu ne travailles pas, ton argent travaille",
+              "text": "Pendant que tu dors :\n\n• Les employés d'Apple conçoivent le prochain iPhone\n• Les vendeurs vendent des produits\n• L'entreprise fait des profits\n\nTu n'as rien fait, mais ta part de ces profits t'appartient."
+            }
+          },
+          {
+            "id": "block_1_4_6",
+            "type": "exercise",
+            "exerciseType": "true_false",
+            "xp": 7,
+            "content": {
+              "question": "Pour gagner de l'argent en investissant, tu dois travailler plus.",
+              "correctAnswer": false,
+              "explanation": "C'est l'inverse ! En investissant, c'est ton argent qui travaille pour toi. Tu peux dormir, voyager, ou vivre ta vie pendant que tes investissements grandissent."
+            }
+          },
+          {
+            "id": "block_1_4_7",
+            "type": "teaching",
+            "content": {
+              "title": "Le cercle vertueux",
+              "text": "1️⃣ L'entreprise crée de la valeur (bons produits, clients satisfaits)\n2️⃣ Les profits augmentent\n3️⃣ L'entreprise vaut plus\n4️⃣ Ton investissement vaut plus\n\nTu profites du travail de milliers de personnes."
+            }
+          },
+          {
+            "id": "block_1_4_8",
+            "type": "exercise",
+            "exerciseType": "multiple_choice",
+            "xp": 7,
+            "content": {
+              "question": "Pourquoi les actionnaires d'Apple ont-ils gagné de l'argent sur les 20 dernières années ?",
+              "options": [
+                {"id": "a", "text": "Par chance"},
+                {"id": "b", "text": "Parce qu'Apple a créé d'excellents produits et fait des profits énormes"},
+                {"id": "c", "text": "Parce que la bourse monte toujours"},
+                {"id": "d", "text": "Parce qu'ils ont bien choisi le moment d'acheter"}
+              ],
+              "correctAnswer": "b",
+              "explanation": "Apple a créé l'iPhone, l'iPad, et bien d'autres produits que des milliards de personnes achètent. Cette création de valeur réelle a enrichi les actionnaires."
+            }
+          },
+          {
+            "id": "block_1_4_9",
+            "type": "exercise",
+            "exerciseType": "scenario_decision",
+            "xp": 7,
+            "content": {
+              "scenario": "Tu hésites entre deux entreprises :\n\nEntreprise A : Produits moyens, clients peu satisfaits, profits stagnants\n\nEntreprise B : Produits innovants, clients fidèles, profits en croissance",
+              "question": "Laquelle a le plus de chances d'enrichir ses actionnaires ?",
+              "options": [
+                {"id": "a", "text": "Entreprise A"},
+                {"id": "b", "text": "Entreprise B"},
+                {"id": "c", "text": "Impossible à dire"}
+              ],
+              "correctAnswer": "b",
+              "explanation": "B crée plus de valeur → plus de profits → plus de richesse pour les actionnaires. La qualité de l'entreprise détermine les gains des investisseurs."
+            }
+          }
+        ],
+        "finalQuiz": {
+          "id": "quiz_1_4",
+          "title": "Quiz final du chapitre",
+          "questions": [
+            {
+              "id": "q1",
+              "type": "multiple_choice",
+              "question": "Résumé : Pourquoi les investisseurs gagnent-ils de l'argent ?",
+              "options": [
+                {"id": "a", "text": "Parce qu'ils prennent des risques au casino"},
+                {"id": "b", "text": "Parce qu'ils possèdent une partie d'entreprises qui créent de la valeur"},
+                {"id": "c", "text": "Parce que les prix montent toujours"},
+                {"id": "d", "text": "Parce qu'ils sont plus intelligents que les autres"}
+              ],
+              "correctAnswer": "b",
+              "explanation": "Les investisseurs gagnent de l'argent parce qu'ils sont propriétaires d'entreprises qui créent de la richesse. Quand l'entreprise réussit, ils réussissent."
+            },
+            {
+              "id": "q2",
+              "type": "true_false",
+              "question": "Un investisseur peut gagner de l'argent de deux façons : la plus-value et les dividendes.",
+              "correctAnswer": true,
+              "explanation": "Exact ! Plus-value = vendre plus cher. Dividendes = recevoir une partie des profits. Les deux peuvent t'enrichir."
+            }
+          ]
+        },
+        "completion": {
+          "message": "Félicitations ! Tu as terminé le Chapitre 1 !",
+          "xpEarned": 35,
+          "totalChapterXP": 130,
+          "badgeEarned": {
+            "id": "badge_lesson_1_4",
+            "name": "Créateur de valeur",
+            "icon": "💎",
+            "description": "Tu comprends pourquoi les investissements créent de la richesse"
+          },
+          "chapterComplete": true,
+          "nextChapter": "chapter_2"
+        }
+      }
+    ]
+  },
+  "chapterSummary": {
+    "totalBlocks": 37,
+    "totalExercises": 26,
+    "totalTeachingBlocks": 11,
+    "exerciseBreakdown": {
+      "multiple_choice": 9,
+      "true_false": 5,
+      "drag_and_drop": 1,
+      "match_pairs": 1,
+      "fill_blank": 1,
+      "order_steps": 2,
+      "scenario_decision": 5,
+      "mini_calculation": 3
+    },
+    "xpBreakdown": {
+      "lesson_1_1": 30,
+      "lesson_1_2": 30,
+      "lesson_1_3": 35,
+      "lesson_1_4": 35,
+      "total": 130
+    }
+  }
+}

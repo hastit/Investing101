@@ -1,0 +1,770 @@
+{
+  "module": {
+    "id": "module_1",
+    "title": "Bases de l'investissement",
+    "icon": "📈",
+    "themeColor": "#34C759",
+    "totalXP": 1400,
+    "totalLessons": 26,
+    "totalExercises": 170,
+    "estimatedDuration": "4h30 - 5h30",
+    "moduleBadge": {
+      "id": "badge_module_1",
+      "name": "Investisseur Débutant",
+      "icon": "🎓"
+    },
+    "chapters": [
+      {
+        "id": "chapter_1",
+        "title": "Pourquoi les investissements créent de la valeur",
+        "icon": "💡",
+        "color": "#90EE90",
+        "totalXP": 130,
+        "chapterBadge": {
+          "id": "badge_ch1",
+          "name": "Première étincelle",
+          "icon": "✨"
+        },
+        "lessons": [
+          {
+            "id": "lesson_1_1",
+            "title": "Qu'est-ce qu'un investissement ?",
+            "learningObjectives": [
+              "Comprendre la différence entre dépenser et investir",
+              "Savoir ce qui qualifie un placement d'investissement",
+              "Identifier des exemples d'investissements vs non-investissements"
+            ],
+            "estimatedDuration": "8-10 minutes",
+            "exerciseCount": 6,
+            "exerciseTypes": ["multiple_choice", "true_false", "drag_and_drop"],
+            "xpReward": 30,
+            "badgeUnlocked": null,
+            "prerequisites": []
+          },
+          {
+            "id": "lesson_1_2",
+            "title": "Posséder une entreprise vs prêter de l'argent",
+            "learningObjectives": [
+              "Distinguer actionnaire et créancier",
+              "Comprendre ce que signifie posséder une part d'entreprise",
+              "Comprendre ce que signifie prêter de l'argent à une entreprise"
+            ],
+            "estimatedDuration": "8-10 minutes",
+            "exerciseCount": 5,
+            "exerciseTypes": ["match_pairs", "multiple_choice", "scenario_decision"],
+            "xpReward": 30,
+            "badgeUnlocked": null,
+            "prerequisites": ["lesson_1_1"]
+          },
+          {
+            "id": "lesson_1_3",
+            "title": "Comment une entreprise crée de la richesse",
+            "learningObjectives": [
+              "Comprendre le cycle : produit → clients → revenus → profits",
+              "Savoir pourquoi une entreprise rentable prend de la valeur",
+              "Faire le lien entre croissance d'entreprise et valeur pour l'investisseur"
+            ],
+            "estimatedDuration": "10-12 minutes",
+            "exerciseCount": 6,
+            "exerciseTypes": ["order_steps", "fill_blank", "mini_calculation"],
+            "xpReward": 35,
+            "badgeUnlocked": null,
+            "prerequisites": ["lesson_1_2"]
+          },
+          {
+            "id": "lesson_1_4",
+            "title": "Pourquoi les investisseurs gagnent de l'argent",
+            "learningObjectives": [
+              "Comprendre que l'investisseur partage les profits de l'entreprise",
+              "Savoir que la valeur de l'investissement suit la valeur de l'entreprise",
+              "Comprendre le concept de création de valeur partagée"
+            ],
+            "estimatedDuration": "8-10 minutes",
+            "exerciseCount": 5,
+            "exerciseTypes": ["multiple_choice", "true_false", "scenario_decision"],
+            "xpReward": 35,
+            "badgeUnlocked": {
+              "id": "badge_lesson_1_4",
+              "name": "Créateur de valeur",
+              "icon": "💎"
+            },
+            "prerequisites": ["lesson_1_3"]
+          }
+        ]
+      },
+      {
+        "id": "chapter_2",
+        "title": "Le couple risque / rendement",
+        "icon": "⚖️",
+        "color": "#FFA500",
+        "totalXP": 110,
+        "chapterBadge": {
+          "id": "badge_ch2",
+          "name": "Équilibriste",
+          "icon": "🎯"
+        },
+        "lessons": [
+          {
+            "id": "lesson_2_1",
+            "title": "Rendement et risque - Les bases",
+            "learningObjectives": [
+              "Définir le rendement (ce qu'on gagne)",
+              "Définir le risque (ce qu'on peut perdre)",
+              "Comprendre pourquoi rendements élevés = risque élevé",
+              "Reconnaître les promesses trop belles pour être vraies"
+            ],
+            "estimatedDuration": "12-15 minutes",
+            "exerciseCount": 8,
+            "exerciseTypes": ["multiple_choice", "tap_correct_graph", "mini_calculation", "identify_mistakes"],
+            "xpReward": 50,
+            "badgeUnlocked": null,
+            "prerequisites": ["chapter_1"]
+          },
+          {
+            "id": "lesson_2_2",
+            "title": "Les différents types de risques",
+            "learningObjectives": [
+              "Identifier le risque d'entreprise (une seule société)",
+              "Identifier le risque sectoriel (toute une industrie)",
+              "Identifier le risque géographique (un seul pays)",
+              "Comprendre le risque d'inflation",
+              "Comprendre le risque de change"
+            ],
+            "estimatedDuration": "15-18 minutes",
+            "exerciseCount": 10,
+            "exerciseTypes": ["match_pairs", "drag_and_drop", "scenario_decision", "multiple_choice"],
+            "xpReward": 60,
+            "badgeUnlocked": {
+              "id": "badge_lesson_2_2",
+              "name": "Détecteur de risques",
+              "icon": "🔍"
+            },
+            "prerequisites": ["lesson_2_1"]
+          }
+        ]
+      },
+      {
+        "id": "chapter_3",
+        "title": "Les intérêts composés",
+        "icon": "🚀",
+        "color": "#007AFF",
+        "totalXP": 100,
+        "chapterBadge": {
+          "id": "badge_ch3",
+          "name": "Maître du temps",
+          "icon": "⏰"
+        },
+        "lessons": [
+          {
+            "id": "lesson_3_1",
+            "title": "Croissance simple vs composée",
+            "learningObjectives": [
+              "Comprendre la croissance linéaire (intérêts simples)",
+              "Comprendre la croissance exponentielle (intérêts composés)",
+              "Calculer la différence sur 10, 20, 30 ans",
+              "Comprendre pourquoi réinvestir fait toute la différence"
+            ],
+            "estimatedDuration": "12-15 minutes",
+            "exerciseCount": 8,
+            "exerciseTypes": ["tap_correct_graph", "mini_calculation", "multiple_choice", "fill_blank"],
+            "xpReward": 50,
+            "badgeUnlocked": null,
+            "prerequisites": ["chapter_2"]
+          },
+          {
+            "id": "lesson_3_2",
+            "title": "Le temps comme meilleur allié",
+            "learningObjectives": [
+              "Comprendre l'avantage de commencer tôt",
+              "Visualiser l'impact de 10 ans de plus ou de moins",
+              "Comprendre le coût d'opportunité de ne pas investir",
+              "Calculer combien coûte chaque année d'attente"
+            ],
+            "estimatedDuration": "12-15 minutes",
+            "exerciseCount": 8,
+            "exerciseTypes": ["mini_calculation", "tap_correct_graph", "scenario_decision", "true_false"],
+            "xpReward": 50,
+            "badgeUnlocked": {
+              "id": "badge_lesson_3_2",
+              "name": "Ami du temps",
+              "icon": "⌛"
+            },
+            "prerequisites": ["lesson_3_1"]
+          }
+        ]
+      },
+      {
+        "id": "chapter_4",
+        "title": "Les classes d'actifs",
+        "icon": "🎨",
+        "color": "#AF52DE",
+        "totalXP": 160,
+        "chapterBadge": {
+          "id": "badge_ch4",
+          "name": "Collectionneur d'actifs",
+          "icon": "🏆"
+        },
+        "lessons": [
+          {
+            "id": "lesson_4_1",
+            "title": "Les actions",
+            "learningObjectives": [
+              "Savoir ce qu'est une action",
+              "Comprendre ce que signifie être actionnaire",
+              "Connaître les avantages (potentiel de croissance élevé)",
+              "Connaître les inconvénients (volatilité, risque de perte)"
+            ],
+            "estimatedDuration": "10-12 minutes",
+            "exerciseCount": 6,
+            "exerciseTypes": ["multiple_choice", "true_false", "fill_blank", "flashcards"],
+            "xpReward": 40,
+            "badgeUnlocked": null,
+            "prerequisites": ["chapter_3"]
+          },
+          {
+            "id": "lesson_4_2",
+            "title": "Les obligations",
+            "learningObjectives": [
+              "Savoir ce qu'est une obligation",
+              "Comprendre qu'on prête de l'argent et reçoit des intérêts",
+              "Connaître les avantages (revenus réguliers, moins de risque)",
+              "Connaître les inconvénients (rendement plus faible)"
+            ],
+            "estimatedDuration": "10-12 minutes",
+            "exerciseCount": 6,
+            "exerciseTypes": ["multiple_choice", "match_pairs", "scenario_decision", "flashcards"],
+            "xpReward": 40,
+            "badgeUnlocked": null,
+            "prerequisites": ["lesson_4_1"]
+          },
+          {
+            "id": "lesson_4_3",
+            "title": "Les matières premières",
+            "learningObjectives": [
+              "Savoir ce que sont les matières premières (or, pétrole, blé...)",
+              "Comprendre qu'elles ne produisent pas de revenus",
+              "Savoir pourquoi l'or est considéré comme une valeur refuge",
+              "Comprendre leur rôle dans un portefeuille"
+            ],
+            "estimatedDuration": "10-12 minutes",
+            "exerciseCount": 6,
+            "exerciseTypes": ["drag_and_drop", "multiple_choice", "true_false", "image_question"],
+            "xpReward": 40,
+            "badgeUnlocked": null,
+            "prerequisites": ["lesson_4_2"]
+          },
+          {
+            "id": "lesson_4_4",
+            "title": "Les liquidités (Cash)",
+            "learningObjectives": [
+              "Comprendre le rôle du cash dans un portefeuille",
+              "Savoir que le cash perd de la valeur avec l'inflation",
+              "Comprendre quand garder du cash est utile",
+              "Comparer les 4 classes d'actifs"
+            ],
+            "estimatedDuration": "10-12 minutes",
+            "exerciseCount": 7,
+            "exerciseTypes": ["match_pairs", "multiple_choice", "drag_and_drop", "scenario_decision"],
+            "xpReward": 40,
+            "badgeUnlocked": {
+              "id": "badge_lesson_4_4",
+              "name": "Expert des actifs",
+              "icon": "🎯"
+            },
+            "prerequisites": ["lesson_4_3"]
+          }
+        ]
+      },
+      {
+        "id": "chapter_5",
+        "title": "Pourquoi les prix montent et descendent",
+        "icon": "📊",
+        "color": "#FF3B30",
+        "totalXP": 100,
+        "chapterBadge": {
+          "id": "badge_ch5",
+          "name": "Lecteur de marché",
+          "icon": "📈"
+        },
+        "lessons": [
+          {
+            "id": "lesson_5_1",
+            "title": "L'offre et la demande",
+            "learningObjectives": [
+              "Comprendre que le prix est fixé par l'offre et la demande",
+              "Savoir que beaucoup d'acheteurs = prix monte",
+              "Savoir que beaucoup de vendeurs = prix baisse",
+              "Appliquer ce concept aux actions"
+            ],
+            "estimatedDuration": "10-12 minutes",
+            "exerciseCount": 6,
+            "exerciseTypes": ["tap_correct_graph", "multiple_choice", "scenario_decision", "fill_blank"],
+            "xpReward": 45,
+            "badgeUnlocked": null,
+            "prerequisites": ["chapter_4"]
+          },
+          {
+            "id": "lesson_5_2",
+            "title": "Bid, Ask, Spread et ordres d'achat",
+            "learningObjectives": [
+              "Comprendre le prix Bid (ce que les acheteurs proposent)",
+              "Comprendre le prix Ask (ce que les vendeurs demandent)",
+              "Comprendre le Spread (la différence)",
+              "Savoir comment passer un ordre d'achat"
+            ],
+            "estimatedDuration": "12-15 minutes",
+            "exerciseCount": 8,
+            "exerciseTypes": ["fill_blank", "mini_calculation", "match_pairs", "scenario_decision"],
+            "xpReward": 55,
+            "badgeUnlocked": {
+              "id": "badge_lesson_5_2",
+              "name": "Trader en herbe",
+              "icon": "💹"
+            },
+            "prerequisites": ["lesson_5_1"]
+          }
+        ]
+      },
+      {
+        "id": "chapter_6",
+        "title": "La diversification",
+        "icon": "🥧",
+        "color": "#5AC8FA",
+        "totalXP": 100,
+        "chapterBadge": {
+          "id": "badge_ch6",
+          "name": "Stratège prudent",
+          "icon": "🛡️"
+        },
+        "lessons": [
+          {
+            "id": "lesson_6_1",
+            "title": "Pourquoi tout mettre dans une seule entreprise est dangereux",
+            "learningObjectives": [
+              "Comprendre le risque de concentration",
+              "Voir des exemples d'entreprises qui ont fait faillite",
+              "Comprendre qu'une entreprise peut perdre 100%",
+              "Visualiser l'impact sur un portefeuille non diversifié"
+            ],
+            "estimatedDuration": "10-12 minutes",
+            "exerciseCount": 6,
+            "exerciseTypes": ["scenario_decision", "multiple_choice", "tap_correct_graph", "true_false"],
+            "xpReward": 45,
+            "badgeUnlocked": null,
+            "prerequisites": ["chapter_5"]
+          },
+          {
+            "id": "lesson_6_2",
+            "title": "Réduire le risque grâce à la diversification",
+            "learningObjectives": [
+              "Comprendre le principe 'ne pas mettre tous ses œufs dans le même panier'",
+              "Savoir diversifier par secteur, géographie, classe d'actifs",
+              "Comprendre que la diversification réduit le risque sans réduire le rendement espéré",
+              "Construire un portefeuille diversifié simple"
+            ],
+            "estimatedDuration": "12-15 minutes",
+            "exerciseCount": 8,
+            "exerciseTypes": ["portfolio_building", "drag_and_drop", "identify_mistakes", "multiple_choice"],
+            "xpReward": 55,
+            "badgeUnlocked": {
+              "id": "badge_lesson_6_2",
+              "name": "Diversificateur",
+              "icon": "🌈"
+            },
+            "prerequisites": ["lesson_6_1"]
+          }
+        ]
+      },
+      {
+        "id": "chapter_7",
+        "title": "L'inflation",
+        "icon": "💸",
+        "color": "#FF9500",
+        "totalXP": 50,
+        "chapterBadge": {
+          "id": "badge_ch7",
+          "name": "Gardien du pouvoir d'achat",
+          "icon": "🏦"
+        },
+        "lessons": [
+          {
+            "id": "lesson_7_1",
+            "title": "Pouvoir d'achat et rendements réels",
+            "learningObjectives": [
+              "Comprendre ce qu'est le pouvoir d'achat",
+              "Comprendre que l'inflation érode la valeur de l'argent",
+              "Distinguer rendement nominal (affiché) et rendement réel (après inflation)",
+              "Calculer un rendement réel simple"
+            ],
+            "estimatedDuration": "12-15 minutes",
+            "exerciseCount": 8,
+            "exerciseTypes": ["mini_calculation", "fill_blank", "multiple_choice", "scenario_decision"],
+            "xpReward": 50,
+            "badgeUnlocked": {
+              "id": "badge_lesson_7_1",
+              "name": "Anti-inflation",
+              "icon": "🛡️"
+            },
+            "prerequisites": ["chapter_6"]
+          }
+        ]
+      },
+      {
+        "id": "chapter_8",
+        "title": "Comment les investisseurs gagnent de l'argent",
+        "icon": "💰",
+        "color": "#FFD700",
+        "totalXP": 100,
+        "chapterBadge": {
+          "id": "badge_ch8",
+          "name": "Générateur de revenus",
+          "icon": "💵"
+        },
+        "lessons": [
+          {
+            "id": "lesson_8_1",
+            "title": "La plus-value",
+            "learningObjectives": [
+              "Comprendre ce qu'est une plus-value (vendre plus cher qu'on a acheté)",
+              "Comprendre ce qu'est une moins-value (vendre moins cher)",
+              "Savoir que la plus-value n'est réalisée qu'à la vente",
+              "Calculer une plus-value simple"
+            ],
+            "estimatedDuration": "10-12 minutes",
+            "exerciseCount": 6,
+            "exerciseTypes": ["mini_calculation", "multiple_choice", "fill_blank", "true_false"],
+            "xpReward": 45,
+            "badgeUnlocked": null,
+            "prerequisites": ["chapter_7"]
+          },
+          {
+            "id": "lesson_8_2",
+            "title": "Dividendes et intérêts",
+            "learningObjectives": [
+              "Comprendre ce qu'est un dividende (part des profits distribuée)",
+              "Comprendre ce que sont les intérêts (rémunération d'un prêt)",
+              "Distinguer revenus passifs vs plus-value",
+              "Comprendre l'avantage des revenus réguliers"
+            ],
+            "estimatedDuration": "12-15 minutes",
+            "exerciseCount": 7,
+            "exerciseTypes": ["match_pairs", "multiple_choice", "scenario_decision", "fill_blank"],
+            "xpReward": 55,
+            "badgeUnlocked": {
+              "id": "badge_lesson_8_2",
+              "name": "Rentier en formation",
+              "icon": "🎩"
+            },
+            "prerequisites": ["lesson_8_1"]
+          }
+        ]
+      },
+      {
+        "id": "chapter_9",
+        "title": "Les ETF",
+        "icon": "📦",
+        "color": "#1C3D5A",
+        "totalXP": 100,
+        "chapterBadge": {
+          "id": "badge_ch9",
+          "name": "Expert ETF",
+          "icon": "🏅"
+        },
+        "lessons": [
+          {
+            "id": "lesson_9_1",
+            "title": "Qu'est-ce qu'un ETF ?",
+            "learningObjectives": [
+              "Comprendre qu'un ETF est un panier d'actions",
+              "Savoir qu'on achète un ETF comme une action",
+              "Comprendre l'avantage de la diversification instantanée",
+              "Connaître les frais réduits des ETF"
+            ],
+            "estimatedDuration": "10-12 minutes",
+            "exerciseCount": 6,
+            "exerciseTypes": ["multiple_choice", "true_false", "fill_blank", "flashcards"],
+            "xpReward": 45,
+            "badgeUnlocked": null,
+            "prerequisites": ["chapter_8"]
+          },
+          {
+            "id": "lesson_9_2",
+            "title": "Les indices et leur popularité",
+            "learningObjectives": [
+              "Comprendre ce qu'est un indice boursier",
+              "Connaître le S&P 500 (500 plus grandes entreprises US)",
+              "Connaître le Nasdaq (entreprises tech US)",
+              "Connaître le CAC 40 (40 plus grandes entreprises françaises)",
+              "Comprendre pourquoi les ETF indiciels sont populaires"
+            ],
+            "estimatedDuration": "12-15 minutes",
+            "exerciseCount": 8,
+            "exerciseTypes": ["match_pairs", "multiple_choice", "drag_and_drop", "image_question"],
+            "xpReward": 55,
+            "badgeUnlocked": {
+              "id": "badge_lesson_9_2",
+              "name": "Connaisseur d'indices",
+              "icon": "📊"
+            },
+            "prerequisites": ["lesson_9_1"]
+          }
+        ]
+      },
+      {
+        "id": "chapter_10",
+        "title": "La psychologie du marché",
+        "icon": "🧠",
+        "color": "#5856D6",
+        "totalXP": 100,
+        "chapterBadge": {
+          "id": "badge_ch10",
+          "name": "Maître des émotions",
+          "icon": "🧘"
+        },
+        "lessons": [
+          {
+            "id": "lesson_10_1",
+            "title": "Peur, cupidité et cycles de marché",
+            "learningObjectives": [
+              "Comprendre que les émotions influencent les marchés",
+              "Identifier la peur (vendre quand ça baisse)",
+              "Identifier la cupidité (acheter quand ça monte trop)",
+              "Comprendre les cycles Bull Market / Bear Market"
+            ],
+            "estimatedDuration": "12-15 minutes",
+            "exerciseCount": 7,
+            "exerciseTypes": ["scenario_decision", "tap_correct_graph", "multiple_choice", "match_pairs"],
+            "xpReward": 50,
+            "badgeUnlocked": null,
+            "prerequisites": ["chapter_9"]
+          },
+          {
+            "id": "lesson_10_2",
+            "title": "Volatilité et opportunités",
+            "learningObjectives": [
+              "Comprendre ce qu'est la volatilité",
+              "Savoir qu'une baisse n'est pas forcément une perte",
+              "Comprendre que les baisses peuvent être des opportunités",
+              "Apprendre à ne pas paniquer"
+            ],
+            "estimatedDuration": "10-12 minutes",
+            "exerciseCount": 7,
+            "exerciseTypes": ["scenario_decision", "true_false", "tap_correct_graph", "multiple_choice"],
+            "xpReward": 50,
+            "badgeUnlocked": {
+              "id": "badge_lesson_10_2",
+              "name": "Zen investor",
+              "icon": "🧘"
+            },
+            "prerequisites": ["lesson_10_1"]
+          }
+        ]
+      },
+      {
+        "id": "chapter_11",
+        "title": "Investir sur le long terme",
+        "icon": "🏔️",
+        "color": "#228B22",
+        "totalXP": 100,
+        "chapterBadge": {
+          "id": "badge_ch11",
+          "name": "Vision long terme",
+          "icon": "🔭"
+        },
+        "lessons": [
+          {
+            "id": "lesson_11_1",
+            "title": "Investir vs spéculer",
+            "learningObjectives": [
+              "Distinguer investissement (long terme) et spéculation (court terme)",
+              "Comprendre les risques de la spéculation",
+              "Savoir pourquoi le long terme favorise l'investisseur",
+              "Reconnaître les comportements spéculatifs"
+            ],
+            "estimatedDuration": "10-12 minutes",
+            "exerciseCount": 6,
+            "exerciseTypes": ["multiple_choice", "identify_mistakes", "scenario_decision", "true_false"],
+            "xpReward": 45,
+            "badgeUnlocked": null,
+            "prerequisites": ["chapter_10"]
+          },
+          {
+            "id": "lesson_11_2",
+            "title": "Time in the market et Dollar Cost Averaging",
+            "learningObjectives": [
+              "Comprendre 'Time in the market beats timing the market'",
+              "Comprendre le Dollar Cost Averaging (investir régulièrement)",
+              "Voir l'avantage de lisser son prix d'achat",
+              "Calculer l'effet du DCA sur différents scénarios"
+            ],
+            "estimatedDuration": "12-15 minutes",
+            "exerciseCount": 8,
+            "exerciseTypes": ["mini_calculation", "tap_correct_graph", "multiple_choice", "scenario_decision"],
+            "xpReward": 55,
+            "badgeUnlocked": {
+              "id": "badge_lesson_11_2",
+              "name": "Investisseur régulier",
+              "icon": "📅"
+            },
+            "prerequisites": ["lesson_11_1"]
+          }
+        ]
+      },
+      {
+        "id": "chapter_final",
+        "title": "Construire son premier portefeuille",
+        "icon": "🎓",
+        "color": "#FFD700",
+        "totalXP": 150,
+        "chapterBadge": {
+          "id": "badge_ch_final",
+          "name": "Diplômé Trading101",
+          "icon": "🏆"
+        },
+        "lessons": [
+          {
+            "id": "lesson_final",
+            "title": "Mission 10 000€",
+            "learningObjectives": [
+              "Appliquer toutes les connaissances du module",
+              "Construire un portefeuille personnalisé avec 10 000€ virtuels",
+              "Comprendre les forces et faiblesses de différentes allocations",
+              "Prendre une décision d'investissement éclairée"
+            ],
+            "estimatedDuration": "15-20 minutes",
+            "exerciseCount": 10,
+            "exerciseTypes": ["portfolio_building", "scenario_decision", "identify_mistakes"],
+            "xpReward": 150,
+            "badgeUnlocked": {
+              "id": "badge_final_diplome",
+              "name": "Diplômé Trading101",
+              "icon": "🏆"
+            },
+            "additionalBadge": {
+              "id": "badge_final_portfolio",
+              "name": "Premier portefeuille",
+              "icon": "💼"
+            },
+            "prerequisites": ["chapter_11"],
+            "isCapstone": true,
+            "portfolioOptions": [
+              {
+                "name": "100% Apple",
+                "allocation": {"AAPL": 100},
+                "strengths": ["Exposition à une entreprise leader", "Potentiel de croissance"],
+                "weaknesses": ["Risque de concentration extrême", "Aucune diversification"],
+                "profile": "Très agressif, non recommandé"
+              },
+              {
+                "name": "100% ETF S&P 500",
+                "allocation": {"SP500_ETF": 100},
+                "strengths": ["Diversification instantanée (500 entreprises)", "Frais faibles"],
+                "weaknesses": ["Exposition uniquement aux US", "Pas de protection contre les baisses"],
+                "profile": "Croissance long terme"
+              },
+              {
+                "name": "Équilibré classique",
+                "allocation": {"SP500_ETF": 70, "BONDS": 20, "CASH": 10},
+                "strengths": ["Équilibré", "Diversifié", "Protection partielle contre les baisses"],
+                "weaknesses": ["Rendement potentiellement plus faible"],
+                "profile": "Équilibré, recommandé pour débutants"
+              },
+              {
+                "name": "Tech & Or",
+                "allocation": {"AAPL": 50, "GOLD": 50},
+                "strengths": ["Deux actifs décorrélés"],
+                "weaknesses": ["Concentration sur une seule action", "Or ne produit pas de revenus"],
+                "profile": "Mixte risqué"
+              }
+            ],
+            "availableAssets": [
+              {"id": "AAPL", "name": "Apple", "type": "stock"},
+              {"id": "MSFT", "name": "Microsoft", "type": "stock"},
+              {"id": "SP500_ETF", "name": "ETF S&P 500", "type": "etf"},
+              {"id": "NASDAQ_ETF", "name": "ETF Nasdaq", "type": "etf"},
+              {"id": "CAC40_ETF", "name": "ETF CAC 40", "type": "etf"},
+              {"id": "BONDS", "name": "Obligations", "type": "bond"},
+              {"id": "GOLD", "name": "Or", "type": "commodity"},
+              {"id": "OIL", "name": "Pétrole", "type": "commodity"},
+              {"id": "CASH", "name": "Cash", "type": "cash"}
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exerciseTypes": {
+    "multiple_choice": {
+      "id": "multiple_choice",
+      "name": "Choix multiple",
+      "description": "Sélectionner la bonne réponse parmi plusieurs options"
+    },
+    "true_false": {
+      "id": "true_false",
+      "name": "Vrai ou Faux",
+      "description": "Déterminer si une affirmation est vraie ou fausse"
+    },
+    "drag_and_drop": {
+      "id": "drag_and_drop",
+      "name": "Glisser-déposer",
+      "description": "Classer des éléments dans les bonnes catégories"
+    },
+    "match_pairs": {
+      "id": "match_pairs",
+      "name": "Associer les paires",
+      "description": "Relier des concepts correspondants"
+    },
+    "fill_blank": {
+      "id": "fill_blank",
+      "name": "Compléter le texte",
+      "description": "Remplir les espaces vides avec le bon mot"
+    },
+    "tap_correct_graph": {
+      "id": "tap_correct_graph",
+      "name": "Toucher le bon graphique",
+      "description": "Sélectionner le graphique qui correspond à la situation"
+    },
+    "order_steps": {
+      "id": "order_steps",
+      "name": "Ordonner les étapes",
+      "description": "Mettre les étapes dans le bon ordre"
+    },
+    "scenario_decision": {
+      "id": "scenario_decision",
+      "name": "Décision de scénario",
+      "description": "Prendre une décision basée sur un scénario réel"
+    },
+    "mini_calculation": {
+      "id": "mini_calculation",
+      "name": "Mini calcul",
+      "description": "Effectuer un calcul simple"
+    },
+    "portfolio_building": {
+      "id": "portfolio_building",
+      "name": "Construction de portefeuille",
+      "description": "Créer une allocation de portefeuille"
+    },
+    "identify_mistakes": {
+      "id": "identify_mistakes",
+      "name": "Identifier les erreurs",
+      "description": "Trouver les erreurs dans un scénario"
+    },
+    "flashcards": {
+      "id": "flashcards",
+      "name": "Cartes mémoire",
+      "description": "Réviser avec des cartes recto-verso"
+    },
+    "image_question": {
+      "id": "image_question",
+      "name": "Question image",
+      "description": "Répondre à une question basée sur une image"
+    }
+  },
+  "difficultyProgression": [
+    {"phase": "Introduction", "chapters": [1, 2], "difficulty": 1, "focus": "Concepts de base"},
+    {"phase": "Fondations", "chapters": [3, 4, 5], "difficulty": 2, "focus": "Mécanismes essentiels"},
+    {"phase": "Approfondissement", "chapters": [6, 7, 8], "difficulty": 3, "focus": "Stratégies"},
+    {"phase": "Avancé", "chapters": [9, 10, 11], "difficulty": 4, "focus": "Outils et psychologie"},
+    {"phase": "Application", "chapters": ["final"], "difficulty": 5, "focus": "Mise en pratique"}
+  ]
+}

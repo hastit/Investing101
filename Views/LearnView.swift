@@ -2,11 +2,21 @@ import SwiftUI
 
 struct LearnView: View {
     @StateObject private var learningManager = LearningManager()
+    @State private var showInteractiveLesson = false
+    @State private var selectedLesson: LessonData?
+    @State private var chapterData: ChapterData?
+    @State private var totalXPEarned: Int = 0
     
     var body: some View {
         NavigationView {
             ScrollView {
                 VStack(alignment: .leading, spacing: 20) {
+                    // NEW: Trading101 Interactive Lessons Banner
+                    Trading101BannerView(
+                        totalXP: totalXPEarned,
+                        onStartLesson: { loadAndShowLesson() }
+                    )
+                    
                     // Progress overview
                     VStack(alignment: .leading, spacing: 12) {
                         Text("Your Progress")
@@ -37,7 +47,123 @@ struct LearnView: View {
                 .padding(.vertical)
             }
             .navigationTitle("Learn")
+            .fullScreenCover(isPresented: $showInteractiveLesson) {
+                if let lesson = selectedLesson {
+                    LessonPlayerView(
+                        lesson: lesson,
+                        onClose: {
+                            showInteractiveLesson = false
+                        },
+                        onComplete: { completedLesson, xpEarned in
+                            totalXPEarned += xpEarned
+                            showInteractiveLesson = false
+                        }
+                    )
+                }
+            }
+            .onAppear {
+                loadChapterData()
+            }
         }
+    }
+    
+    private func loadChapterData() {
+        guard let url = Bundle.main.url(forResource: "Chapter1_Content", withExtension: "json") else {
+            print("Chapter1_Content.json not found in bundle")
+            return
+        }
+        
+        do {
+            let data = try Data(contentsOf: url)
+            let decoder = JSONDecoder()
+            chapterData = try decoder.decode(ChapterData.self, from: data)
+            print("Successfully loaded chapter data with \(chapterData?.chapter.lessons.count ?? 0) lessons")
+        } catch {
+            print("Failed to decode chapter data: \(error)")
+        }
+    }
+    
+    private func loadAndShowLesson() {
+        if let lesson = chapterData?.chapter.lessons.first {
+            selectedLesson = lesson
+            showInteractiveLesson = true
+        } else {
+            loadChapterData()
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) {
+                if let lesson = chapterData?.chapter.lessons.first {
+                    selectedLesson = lesson
+                    showInteractiveLesson = true
+                }
+            }
+        }
+    }
+}
+
+// MARK: - Trading101 Banner
+
+struct Trading101BannerView: View {
+    let totalXP: Int
+    let onStartLesson: () -> Void
+    
+    var body: some View {
+        VStack(alignment: .leading, spacing: 16) {
+            HStack {
+                VStack(alignment: .leading, spacing: 4) {
+                    Text("🎓 Trading101")
+                        .font(.title2)
+                        .fontWeight(.bold)
+                    Text("Interactive Lessons")
+                        .font(.subheadline)
+                        .foregroundColor(.secondary)
+                }
+                
+                Spacer()
+                
+                if totalXP > 0 {
+                    HStack(spacing: 4) {
+                        Image(systemName: "bolt.fill")
+                            .foregroundColor(.yellow)
+                        Text("\(totalXP) XP")
+                            .font(.headline)
+                            .foregroundColor(.yellow)
+                    }
+                    .padding(.horizontal, 12)
+                    .padding(.vertical, 6)
+                    .background(Color.yellow.opacity(0.2))
+                    .cornerRadius(20)
+                }
+            }
+            
+            Text("Chapitre 1: Pourquoi les investissements créent de la valeur")
+                .font(.subheadline)
+                .foregroundColor(.primary)
+            
+            Button(action: onStartLesson) {
+                HStack {
+                    Image(systemName: "play.fill")
+                    Text("Commencer la leçon 1.1")
+                        .fontWeight(.semibold)
+                }
+                .frame(maxWidth: .infinity)
+                .padding(.vertical, 14)
+                .background(
+                    LinearGradient(
+                        colors: [Color.green, Color.green.opacity(0.8)],
+                        startPoint: .leading,
+                        endPoint: .trailing
+                    )
+                )
+                .foregroundColor(.white)
+                .cornerRadius(12)
+            }
+        }
+        .padding()
+        .background(
+            RoundedRectangle(cornerRadius: 16)
+                .fill(Color(.systemBackground))
+                .shadow(color: .black.opacity(0.1), radius: 8, x: 0, y: 4)
+        )
+        .padding(.horizontal)
     }
 }
 

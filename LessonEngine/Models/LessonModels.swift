@@ -69,6 +69,54 @@ struct BlockContent: Codable {
     // Image question
     let imageUrl: String?
     let imagePlaceholder: String?
+    
+    init(
+        title: String? = nil,
+        text: String? = nil,
+        question: String? = nil,
+        options: [AnswerOption]? = nil,
+        correctAnswer: CorrectAnswer? = nil,
+        explanation: String? = nil,
+        items: [DragItem]? = nil,
+        categories: [Category]? = nil,
+        correctAnswers: [String: String]? = nil,
+        pairs: [MatchPair]? = nil,
+        blanks: [BlankItem]? = nil,
+        correctOrder: [String]? = nil,
+        scenario: String? = nil,
+        inputType: String? = nil,
+        tolerance: Int? = nil,
+        unit: String? = nil,
+        hint: String? = nil,
+        budget: Double? = nil,
+        availableAssets: [PortfolioAsset]? = nil,
+        feedbackRules: [FeedbackRule]? = nil,
+        imageUrl: String? = nil,
+        imagePlaceholder: String? = nil
+    ) {
+        self.title = title
+        self.text = text
+        self.question = question
+        self.options = options
+        self.correctAnswer = correctAnswer
+        self.explanation = explanation
+        self.items = items
+        self.categories = categories
+        self.correctAnswers = correctAnswers
+        self.pairs = pairs
+        self.blanks = blanks
+        self.correctOrder = correctOrder
+        self.scenario = scenario
+        self.inputType = inputType
+        self.tolerance = tolerance
+        self.unit = unit
+        self.hint = hint
+        self.budget = budget
+        self.availableAssets = availableAssets
+        self.feedbackRules = feedbackRules
+        self.imageUrl = imageUrl
+        self.imagePlaceholder = imagePlaceholder
+    }
 }
 
 // MARK: - Exercise Types

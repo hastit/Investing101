@@ -1,16 +1,5 @@
 import SwiftUI
 
-// MARK: - Demo App Entry Point
-
-@main
-struct LessonEngineDemoApp: App {
-    var body: some Scene {
-        WindowGroup {
-            LessonEngineDemo()
-        }
-    }
-}
-
 // MARK: - Demo View
 
 struct LessonEngineDemo: View {

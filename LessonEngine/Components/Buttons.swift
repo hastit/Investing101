@@ -7,9 +7,9 @@ struct PrimaryButton: View {
     let icon: String?
     let action: () -> Void
     var isEnabled: Bool = true
-    var style: ButtonStyle = .primary
+    var style: PrimaryButtonStyle = .primary
     
-    enum ButtonStyle {
+    enum PrimaryButtonStyle {
         case primary
         case secondary
         case success

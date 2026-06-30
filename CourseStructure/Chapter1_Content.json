@@ -438,7 +438,7 @@
           {
             "id": "block_1_3_10",
             "type": "exercise",
-            "exerciseType": "mini_calculation",
+            "exerciseType": "multiple_choice",
             "xp": 6,
             "content": {
               "question": "Une startup fait 0€ de profit cette année, mais les investisseurs pensent qu'elle fera 10 millions par an dans 5 ans. La startup peut-elle avoir de la valeur aujourd'hui ?",
